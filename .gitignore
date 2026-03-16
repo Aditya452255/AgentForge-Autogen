@@ -1,0 +1,31 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local Python config
+.venv/
+venv/
+env/
+
+# Secrets and local environment
+.env
+.env.*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Do not push lab notebooks
+1_lab1_autogen_agentchat.ipynb
+2_lab2_autogen_agentchat.ipynb
+3_lab3_autogen_core.ipynb
+4_lab4_autogen_distributed.ipynb
